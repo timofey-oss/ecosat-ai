@@ -1,0 +1,10 @@
+streamlit
+numpy
+pandas
+altair
+pydeck
+matplotlib
+pillow
+rasterio
+pystac-client
+planetary-computer
