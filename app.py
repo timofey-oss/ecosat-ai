@@ -56,16 +56,25 @@ css_rules = (
     ":root { color-scheme: dark !important; }"
     ".stApp, header[data-testid='stHeader'] { background: radial-gradient(circle at 15% 15%, rgb(13,25,35) 0%, rgb(9,12,18) 90%) !important; color: rgb(240,246,252) !important; }"
     "header[data-testid='stHeader'] button, header[data-testid='stHeader'] span, header[data-testid='stHeader'] svg { color: rgb(225,235,245) !important; fill: rgb(225,235,245) !important; }"
-    "section[data-testid='stSidebar'] { background-color: rgb(14,18,26) !important; border-right: 1px solid rgba(255,255,255,0.08) !important; }"
+    "div[data-testid='stSidebarCollapsedControl'], div[data-testid='stExpandSidebarButton'] { width: auto !important; max-width: none !important; overflow: visible !important; z-index: 999999 !important; }"
+    "div[data-testid='stSidebarCollapsedControl'] button, button[data-testid='stExpandSidebarButton'], div[data-testid='stExpandSidebarButton'] > button { width: auto !important; min-width: max-content !important; height: 40px !important; padding: 0 14px !important; border-radius: 12px !important; background: linear-gradient(90deg, rgba(0,230,118,0.22), rgba(0,176,255,0.22)) !important; border: 1.5px solid rgba(0,230,118,0.8) !important; box-shadow: 0 0 14px rgba(0,230,118,0.28) !important; display: inline-flex !important; align-items: center !important; gap: 6px !important; }"
+    "div[data-testid='stSidebarCollapsedControl'] button::after, button[data-testid='stExpandSidebarButton']::after, div[data-testid='stExpandSidebarButton'] > button::after { content: 'Центр управления' !important; color: rgb(235,255,245) !important; font-size: 0.90rem !important; font-weight: 800 !important; white-space: nowrap !important; letter-spacing: 0.2px !important; }"
+    "section[data-testid='stSidebar'] { background-color: rgb(14,18,26) !important; border-right: 1px solid rgba(255,255,255,0.08) !important; min-width: 320px !important; }"
+    "@media (max-width: 640px) { section[data-testid='stSidebar'] { min-width: 86vw !important; } }"
     "section[data-testid='stSidebar'] * { color: rgb(230,237,243) !important; }"
+    "section[data-testid='stSidebar'] div[data-testid='stSelectbox'] { margin-bottom: 10px !important; }"
+    "section[data-testid='stSidebar'] div[data-testid='stSelectbox'] div[data-testid='stWidgetLabel'] p { font-size: 1.08rem !important; font-weight: 800 !important; color: rgb(0,230,118) !important; margin-bottom: 6px !important; }"
+    "section[data-testid='stSidebar'] div[data-testid='stSelectbox'] div[data-baseweb='select'] > div { min-height: 56px !important; padding: 8px 12px !important; border-radius: 13px !important; border: 1.5px solid rgba(0,230,118,0.42) !important; background-color: rgb(22,30,42) !important; }"
+    "section[data-testid='stSidebar'] div[data-testid='stSelectbox'] div[data-baseweb='select'] span, section[data-testid='stSidebar'] div[data-testid='stSelectbox'] div[data-baseweb='select'] div { font-size: 1.02rem !important; font-weight: 600 !important; line-height: 1.35 !important; white-space: normal !important; }"
     "div[data-baseweb='select'] > div, input, textarea { background-color: rgb(22,28,38) !important; border-color: rgba(255,255,255,0.15) !important; color: white !important; }"
     "div[data-baseweb='popover'], div[data-baseweb='popover'] > div, div[data-baseweb='menu'], ul[data-testid='stMainMenuList'], div[data-testid='stMainMenuPopover'], ul[role='listbox'], ul[role='menu'] { background-color: rgb(18,24,34) !important; color: rgb(235,242,250) !important; border-color: rgba(0,230,118,0.28) !important; }"
     "div[data-baseweb='popover'] *, ul[data-testid='stMainMenuList'] *, div[data-testid='stMainMenuPopover'] *, ul[role='listbox'] *, ul[role='menu'] * { color: rgb(235,242,250) !important; }"
     "div[data-testid='stMainMenuPopover'] button, div[data-baseweb='popover'] button { background-color: rgb(26,34,48) !important; color: rgb(235,242,250) !important; border-color: rgba(255,255,255,0.14) !important; }"
+    "ul[role='listbox'] li { padding: 11px 14px !important; font-size: 0.98rem !important; line-height: 1.35 !important; }"
     "ul[role='listbox'] li:hover, ul[role='menu'] li:hover, ul[data-testid='stMainMenuList'] li:hover, div[data-baseweb='menu'] li:hover { background-color: rgba(0,230,118,0.18) !important; }"
-    "div[data-testid='stExpander'] { background-color: rgba(20,27,38,0.85) !important; border: 1px solid rgba(255,255,255,0.12) !important; border-radius: 12px !important; }"
-    "div[data-testid='stExpander'] summary, div[data-testid='stExpander'] summary * { color: rgb(235,242,250) !important; }"
-    "div[data-testid='stAlert'] { background-color: rgba(22,30,44,0.92) !important; color: rgb(235,242,250) !important; border: 1px solid rgba(0,176,255,0.35) !important; }"
+    "div[data-testid='stExpander'] { background-color: rgba(20,27,38,0.85) !important; border: 1px solid rgba(255,255,255,0.12) !important; border-radius: 12px !important; margin-bottom: 8px !important; }"
+    "div[data-testid='stExpander'] summary, div[data-testid='stExpander'] summary * { color: rgb(235,242,250) !important; font-weight: 700 !important; }"
+    "div[data-testid='stAlert'] { background-color: rgba(22,30,44,0.92) !important; color: rgb(235,242,250) !important; border: 1px solid rgba(0,176,255,0.35) !important; border-radius: 12px !important; }"
     "div[data-testid='stAlert'] * { color: rgb(235,242,250) !important; }"
     "div[data-testid='stCaptionContainer'] * { color: rgb(165,180,200) !important; }"
     "div[data-testid='stWidgetLabel'] p, div[data-testid='stWidgetLabel'] label, div[data-testid='stCheckbox'] label p, div[role='radiogroup'] label, div[role='radiogroup'] p { color: rgb(225,235,245) !important; }"
@@ -75,11 +84,9 @@ css_rules = (
     ".slim-sep { height: 1px; background: linear-gradient(90deg, rgba(0,230,118,0.35), rgba(0,176,255,0.18), rgba(255,255,255,0.04)); margin: -8px 0 4px 0; }"
     "button[data-baseweb='tab'] p { color: rgb(180,195,210) !important; font-weight: 600 !important; }"
     "button[data-baseweb='tab'][aria-selected='true'] p { color: rgb(0,230,118) !important; }"
-    ".hero-box { background: linear-gradient(135deg, rgba(0,230,118,0.12), rgba(0,176,255,0.08)); border: 1px solid rgba(0,230,118,0.28); border-radius: 18px; padding: 22px 28px; margin-bottom: 16px; animation: fadeInUp 0.5s ease-out; backdrop-filter: blur(12px); }"
-    ".hero-title { font-size: 2.3rem; font-weight: 900; background: linear-gradient(270deg, rgb(0,230,118), rgb(29,233,182), rgb(0,176,255), rgb(0,230,118)); background-size: 300% 300%; -webkit-background-clip: text; -webkit-text-fill-color: transparent; animation: gradientShift 6s ease infinite; margin: 0; }"
-    ".hero-sub { color: rgb(160,175,195); font-size: 1.02rem; margin-top: 6px; }"
-    ".status-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(0,230,118,0.14); color: rgb(0,230,118); padding: 5px 14px; border-radius: 30px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(0,230,118,0.35); margin-bottom: 8px; }"
-    ".pulse-dot { width: 8px; height: 8px; background-color: rgb(0,230,118); border-radius: 50%; animation: pulseGlow 1.8s infinite; }"
+    ".hero-box { background: linear-gradient(135deg, rgba(0,230,118,0.12), rgba(0,176,255,0.08)); border: 1px solid rgba(0,230,118,0.28); border-radius: 18px; padding: 18px 24px; margin-bottom: 14px; animation: fadeInUp 0.5s ease-out; backdrop-filter: blur(12px); }"
+    ".hero-title { font-size: 2.15rem; font-weight: 900; background: linear-gradient(270deg, rgb(0,230,118), rgb(29,233,182), rgb(0,176,255), rgb(0,230,118)); background-size: 300% 300%; -webkit-background-clip: text; -webkit-text-fill-color: transparent; animation: gradientShift 6s ease infinite; margin: 0; line-height: 1.15; }"
+    ".hero-sub { color: rgb(180,195,215); font-size: 0.98rem; margin-top: 6px; }"
     ".glass-card { background: rgba(22,28,38,0.82); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 18px; transition: all 0.3s ease; animation: fadeInUp 0.6s ease-out; backdrop-filter: blur(10px); color: rgb(240,246,252); }"
     ".glass-card:hover { transform: translateY(-4px); border-color: rgba(0,230,118,0.5); box-shadow: 0 10px 24px rgba(0,230,118,0.15); }"
     ".db-banner { background: rgba(0,176,255,0.1); border-left: 4px solid rgb(0,176,255); padding: 12px 16px; border-radius: 8px; font-size: 0.92rem; color: rgb(210,230,245); margin-bottom: 14px; }"
@@ -89,6 +96,7 @@ css_rules = (
     ".metric-delta { font-size: 0.86rem; font-weight: 600; margin-top: 6px; }"
     "div[data-testid='stButton'], div[data-testid='stDownloadButton'], .stButton, .stDownloadButton { width: 100% !important; }"
     "div[data-testid='stButton'] > button, div[data-testid='stDownloadButton'] > button, .stButton>button, .stDownloadButton>button { width: 100% !important; border-radius: 12px; height: 3.1em; font-weight: 800; font-size: 1.0rem; background: linear-gradient(90deg, rgb(0,200,83), rgb(0,176,255)) !important; color: white !important; border: none !important; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(0,200,83,0.25); }"
+    "div[data-testid='stButton'] > button[kind='primary'], div[data-testid='stButton'] > button[data-testid='stBaseButton-primary'] { min-height: 4.5em !important; height: auto !important; padding: 0.95rem 1.25rem !important; font-size: 1.24rem !important; font-weight: 900 !important; letter-spacing: 0.3px !important; border-radius: 16px !important; box-shadow: 0 6px 26px rgba(0,230,118,0.42) !important; }"
     "div[data-testid='stButton'] > button:hover, div[data-testid='stDownloadButton'] > button:hover, .stButton>button:hover, .stDownloadButton>button:hover { transform: translateY(-2px) scale(1.01); box-shadow: 0 8px 25px rgba(0,230,118,0.45); color: white !important; }"
     "div[data-testid='stLinkButton'], .stLinkButton { width: 100% !important; }"
     "div[data-testid='stLinkButton'] > a, .stLinkButton>a { width: 100% !important; min-height: 3.1em; display: inline-flex; align-items: center; justify-content: center; border-radius: 12px; font-weight: 700; background: rgba(0,176,255,0.14) !important; color: rgb(180,235,255) !important; border: 1px solid rgba(0,176,255,0.45) !important; transition: all 0.25s ease; }"
@@ -329,8 +337,6 @@ if "saved_radar_layer" not in st.session_state:
 
 with st.sidebar:
     st.markdown("<h3>🛰️ Центр управления</h3>", unsafe_allow_html=True)
-    db_label = st.selectbox("🗄️ База спутниковых снимков:", list(DATABASES.keys()))
-    db_code = DATABASES[db_label]
 
     region_name = st.selectbox("📍 Сектор сканирования:", list(REGIONS.keys()))
     if region_name != st.session_state["last_region"]:
@@ -346,12 +352,15 @@ with st.sidebar:
     else:
         st.caption("Режим: `Ручной выбор на карте мира`")
 
-    st.divider()
-    year_1 = st.slider("📅 Базовый срез (Год):", 2017, 2025, 2020)
-    year_2 = st.slider("📅 Целевой срез (Год):", 2018, 2026, 2025)
+    db_label = st.selectbox("🗄️ База спутниковых снимков:", list(DATABASES.keys()))
+    db_code = DATABASES[db_label]
 
     st.divider()
-    with st.expander("⚙️ Калибровка сенсора", expanded=True):
+    with st.expander("📅 Срезы годов", expanded=False):
+        year_1 = st.slider("📅 Базовый срез (Год):", 2017, 2025, 2020)
+        year_2 = st.slider("📅 Целевой срез (Год):", 2018, 2026, 2025)
+
+    with st.expander("⚙️ Калибровка сенсора", expanded=False):
         cloud_max = st.slider("Целевой порог облачности (%):", 5, 50, 15, 5)
         ndvi_cutoff = st.slider("Порог плотной биомассы (NDVI):", 0.20, 0.60, 0.35, 0.05)
         diff_cutoff = st.slider("Порог детекции вырубок (Δ NDVI):", 0.05, 0.25, 0.12, 0.01)
@@ -360,9 +369,8 @@ with st.sidebar:
 
 st.markdown(
     "<div class='hero-box'>"
-    "<div class='status-badge'><span class='pulse-dot'></span> ORBITAL TELEMETRY ONLINE • MULTI-INDEX ENGINE</div>"
-    "<h1 class='hero-title'>🌿 EcoSat AI: Мониторинг зелёных зон</h1>"
-    "<div class='hero-sub'>Мультиспектральный анализ биомассы (NDVI), влажности крон (NDMI), акваторий (NDWI), поиск очагов вырубки и оценка углеродного баланса</div>"
+    "<h1 class='hero-title'>🌿 EcoSat AI</h1>"
+    "<div class='hero-sub'>Спутниковый мониторинг зелёных зон и оценка углеродного баланса</div>"
     "</div>",
     unsafe_allow_html=True
 )
@@ -938,7 +946,7 @@ invalid_years = year_1 >= year_2
 with scan_slot:
     if invalid_years:
         st.warning("⚠️ Базовый год должен предшествовать целевому году для расчёта вектора изменений.")
-    scan_clicked = st.button("🚀 Запустить мультиспектральное сканирование", **full_w(st.button))
+    scan_clicked = st.button("🚀 Запустить мультиспектральное сканирование", type="primary", **full_w(st.button))
 
 if scan_clicked:
     if invalid_years:
@@ -964,9 +972,9 @@ if scan_clicked:
             st.session_state.pop("trend_result", None)
 
 if "scan_result" not in st.session_state:
-    st.info("👆 Выберите сектор и нажмите «Запустить мультиспектральное сканирование» выше.")
+    st.info("↖️ Чтобы выбрать лесопарк, спутник или период анализа, откройте **«Центр управления» (>>)** в левом верхнем углу экрана, затем нажмите кнопку сканирования выше.")
 elif st.session_state["scan_result"]["params"] != current_params:
-    st.warning("🔄 Сектор, координаты или параметры калибровки изменены. Нажмите «Запустить мультиспектральное сканирование» выше, чтобы получить актуальные карты.")
+    st.warning("🔄 Параметры в **«Центре управления»** изменены. Нажмите **«Запустить мультиспектральное сканирование»** выше, чтобы обновить карты.")
 else:
     res = st.session_state["scan_result"]
     ndvi_1, ndvi_2 = res["ndvi_1"], res["ndvi_2"]
@@ -1291,5 +1299,3 @@ else:
         ex1, ex2 = st.columns(2)
         ex1.download_button("📄 Скачать аналитический протокол (.txt)", data=raw_report.encode("utf-8"), file_name=f"EcoSat_Protocol_{s_y1}_{s_y2}.txt", mime="text/plain", **full_w(st.download_button))
         ex2.download_button("📊 Скачать таблицу очагов (.csv для Excel)", data=csv_df.to_csv(index=False, sep=";").encode("utf-8-sig"), file_name=f"EcoSat_Hotspots_{s_y1}_{s_y2}.csv", mime="text/csv", **full_w(st.download_button))
-
-st.caption("🛰️ EcoSat AI • Орбитальное ядро активно")
